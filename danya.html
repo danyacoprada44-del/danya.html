@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>De Guzman</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+
+    <h1> Hi, I am Danya C. De Guzman 🌸✨ </h1>
+
+    <!-- Floating Stars -->
+    <div class="star" style="top: 50px; left: 100px; animation-duration: 12s;"></div>
+    <div class="star" style="top: 200px; left: 300px; animation-duration: 15s;"></div>
+    <div class="star" style="top: 400px; left: 500px; animation-duration: 18s;"></div>
+    <div class="star" style="top: 600px; left: 200px; animation-duration: 20s;"></div>
+    <div class="star" style="top: 800px; left: 400px; animation-duration: 17s;"></div>
+
+    <!-- Favorite Captured Moments -->
+    <section>
+        <h2> Favorite Captured Moments ! 📷 </h2>
+        <div class="polaroids">
+            <div class="polaroid">
+                <img src="./media/2.jfif" alt="During our retreat">
+                <p>The night during our retreat</p>
+            </div>
+            <div class="polaroid">
+                <img src="./media/4.jfif" alt="Final Defense">
+                <p>Final Defense for our Pag-Pag subject</p>
+            </div>
+            <div class="polaroid">
+                <img src="./media/1.jfif" alt="Awarding Ceremony">
+                <p>Awarding Ceremony during 11th Grade</p>
+            </div>
+        </div>
+        <a href="#projects" class="button"> See my Favorite Music 🎶 </a>
+    </section>
+
+    <!-- Favorite Music Section -->
+    <section>
+        <h2> Favorite Music 🎶 </h2>
+        <!-- Font Awesome for icons -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        </head>
+
+        <div class="mplayer">
+            <div class="player">
+                <img class="album-art" src="./media/3.jfif"
+                    alt="there is light that never goes out">
+                <div class="song-info">
+                    <h2>There is light that never goes out</h2>
+                    <p>The Smiths</p>
+                </div>
+                <div class="controls">
+                    <button id="prev"><i class="fa-solid fa-backward"></i></button>
+                    <button id="play"><i class="fa-solid fa-play"></i></button>
+                    <button id="next"><i class="fa-solid fa-forward"></i></button>
+                </div>
+                <audio id="audio"
+                    src="media/music.webm"></audio>
+                <script>
+                    const audio = document.getElementById('audio');
+                    const playBtn = document.getElementById('play');
+
+                    playBtn.addEventListener('click', () => {
+                        if (audio.paused) {
+                            audio.play();
+                            playBtn.innerHTML = '<i class="fa-solid fa-pause"></i>';
+                        } else {
+                            audio.pause();
+                            playBtn.innerHTML = '<i class="fa-solid fa-play"></i>';
+                        }
+                    }); 
+                </script>
+            </div>
+            <p>This song reminds me of all the memorable moments I had during my whole senior year. All the fun, sad,
+            angry, and stressed moments I had during my SHS year. </p>
+        </div>
+        <a href="#contact" class="button"> See my Note 🧾</a>
+    </section>
+
+    <!-- Note Section -->
+    <section id="contact">
+        <h2> Note 🧾</h2>
+        <p> <span> To my Future self, </span></p>
+        <p>This is you during her senior high school year. I want to tell you that this journey that you had experienced will all just be part of your young-teenage memories that will remind you that the world did not end when you had to take the SHS strand "STEM", haha. I hope you still remember all the hard times we've experienced during our SHS year. Hopefully, it brought you a good lessons and some unforgettable happy moments.
+      </p>
+        <p>I wish that these memories gave you the biggest courage to step forward into a much bigger journey.</p>
+        <p> Your younger self, Danya <span>🌟</span>!</p>
+        <a href="#About me" class="button">  About me 🤍 </a>
+    </section>
+
+    <!-- About me Section -->
+    <section class="our">
+        <h2> About me 🤍 </h2>
+        <p>Email me at: <span> danyacoprada44@gmail.com </span> <span>💌</span></p>
+        <p><a href="https://www.facebook.com/danyae.ee" class="our">Facebook: <span> Danya Coprada </span> </a><span>✨</span>!</p>
+        <p><a href="https://www.instagram.com/dae.qwy" class="our">Instagram: <span>dae.qwy</span></a><span>🌷</span>!</p>
+        <a href="./Index.html" class="button"> Back to Home</a>
+    </section>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Reyes</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+
+    <h1> Hi, I am Angelica Q. Reyes 🌸✨ </h1>
+
+    <!-- Floating Stars -->
+    <div class="star" style="top: 50px; left: 100px; animation-duration: 12s;"></div>
+    <div class="star" style="top: 200px; left: 300px; animation-duration: 15s;"></div>
+    <div class="star" style="top: 400px; left: 500px; animation-duration: 18s;"></div>
+    <div class="star" style="top: 600px; left: 200px; animation-duration: 20s;"></div>
+    <div class="star" style="top: 800px; left: 400px; animation-duration: 17s;"></div>
+
+    <!-- Favorite Captured Moments -->
+    <section>
+        <h2> Favorite Captured Moments ! 📷 </h2>
+        <div class="polaroids">
+            <div class="polaroid">
+                <img src="./media/ange1.jpg" alt="Class picture">
+                <p>Laughing! Yapping! Learning?</p>
+            </div>
+            <div class="polaroid">
+                <img src="./media/ange3.jpg" alt="sgo">
+                <p>we tried, we learned</p>
+            </div>
+            <div class="polaroid">
+                <img src="./media/ange2.jpg" alt="Cake">
+                <p>Cake That Says I’m Loved</p>
+            </div>
+        </div>
+        <a href="#projects" class="button"> See my Favorite Music 🎶 </a>
+    </section>
+
+    <!-- Favorite Music Section -->
+    <section>
+        <h2> Favorite Music 🎶 </h2>
+        <!-- Font Awesome for icons -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        </head>
+
+        <div class="mplayer">
+            <div class="player">
+                <img class="album-art" src="./media/ange4.png"
+                    alt="there is light that never goes out">
+                <div class="song-info">
+                    <h2>Never Grow Up</h2>
+                    <p>Taylor Swift</p>
+                </div>
+                <div class="controls">
+                    <button id="prev"><i class="fa-solid fa-backward"></i></button>
+                    <button id="play"><i class="fa-solid fa-play"></i></button>
+                    <button id="next"><i class="fa-solid fa-forward"></i></button>
+                </div>
+                <audio id="audio"
+                    src="./media/angemusic.mp4"></audio>
+                <script>
+                    const audio = document.getElementById('audio');
+                    const playBtn = document.getElementById('play');
+
+                    playBtn.addEventListener('click', () => {
+                        if (audio.paused) {
+                            audio.play();
+                            playBtn.innerHTML = '<i class="fa-solid fa-pause"></i>';
+                        } else {
+                            audio.pause();
+                            playBtn.innerHTML = '<i class="fa-solid fa-play"></i>';
+                        }
+                    }); 
+                </script>
+            </div>
+            <p>I chose the song “Never Grow Up” by Taylor Swift because it reminds me to appreciate every moment of my life, especially the simple and innocent ones. The song talks about how fast time goes by and how childhood is something we can never go back to once it’s gone. Listening to it makes me realize that even if I’m excited to grow up and achieve my dreams, there is also beauty in where I am right now. It reminds me to slow down, be grateful, and cherish the people and memories around me.
+            </p>
+            <p>For me, this song reflects my feelings about growing up, sometimes I want to be older and independent, but at the same time, I’m scared of losing the comfort and happiness of being young. “Never Grow Up” feels like a gentle reminder to hold on to my dreams, stay kind, and keep the childlike part of me alive no matter how old I become. That’s why this song represents me and this stage of my life.</p>
+        </div>
+        <a href="#contact" class="button"> See my Note 🧾</a>
+    </section>
+
+    <!-- Note Section -->
+    <section id="contact">
+        <h2> Note 🧾</h2>
+        <p> <span> To my Future self, </span></p>
+        <p>Architecture was my biggest dream, and for a long time, I imagined myself designing buildings and creating spaces that inspire people. But I know that life doesn’t always go the way we expect. Maybe you didn’t become an architect because you didn’t take that course in college.</p>
+        <p>If that’s true, I hope you don’t feel like you failed. Not taking architecture doesn’t mean you gave up on your dreams. Maybe you chose a different path because of practical reasons, family needs, or new opportunities. And that’s okay. Dreams can change, and sometimes we grow in ways we didn’t expect.</p>
+        <P>I hope you found something that still makes you happy and fulfilled. I hope you built a life you’re proud of, even if it looks different from what I imagined. And maybe, in some way, you still carry that love for architecture, whether it’s through art, design, or simply appreciating beautiful structures.</P>
+        <p>Please remember that this version of you dreamed big and believed in you. Even if the dream changed, I hope you never stopped believing in yourself.</p>
+        <p> Your younger self, Angelica <span>🌟</span>!</p>
+        <a href="#About me" class="button">  About me 🤍 </a>
+    </section>
+
+    <!-- About me Section -->
+    <section class="our">
+        <h2> About me 🤍 </h2>
+        <p>Email me at: <span> danyacoprada44@gmail.com </span> <span>💌</span></p>
+        <p><a href="https://www.facebook.com/angelicaserah.reyes" class="our">Facebook: <span> Angelica Q. Reyes </span> </a><span>✨</span>!</p>
+        <p><a href="https://www.instagram.com/aglc.ry/" class="our">Instagram: <span> aglc.ry </span></a><span>🌷</span>!</p>
+        <a href="./Index.html" class="button"> Back to Home</a>
+    </section>
+</body>
+</html>

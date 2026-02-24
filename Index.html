@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>SHS Journey</title>
+<style>
+body {
+  margin: 0;
+  font-family: 'Helvetica Neue', sans-serif;
+  background: #f5dfe4;
+  color: #f3a3d2;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 8%;
+  background-color: white;
+  
+}
+
+nav a {
+  text-decoration: none;
+  color: #974d7e;
+  margin-left: 20px;
+  margin-top: 10%;
+  font-weight: 500;
+}
+
+.hero {
+  padding: 120px 8%;
+}
+
+.hero h1 {
+  font-size: 4rem;
+  margin-bottom: 20px;
+}
+
+.hero span {
+  color: #974d7e;
+}
+
+.projects {
+  padding: 80px 8%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.card-link {  
+    text-decoration: none; /* Remove underline */
+    color: inherit;        /* remove default link colors */
+}
+
+.card {
+  background:white;
+  box-shadow: inset;
+  padding: 40px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.card:hover {
+  background: #974d7e;
+  color: white;
+  transform: translateY(-10px);
+}
+
+footer {
+  text-align: center;
+  padding: 40px;
+  color: #974d7e;
+  background-color: white;
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <h2> ABOUT</h2>
+  <div>
+     <a href="file:///C:/Users/HauzPC/Desktop/html.web/Index.html">Home</a>
+    <a href="https://adpi.school/index.html">School</a>
+    <a href="https://www.facebook.com/danyae.ee">Contact</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <h1> SENIOR <br> HIGH SCHOOL <span> JOURNEY </span></h1>
+  <p style="color: #974d7e">Our Journey during Senior High School Year.
+</p>
+</section>
+
+<section class="projects">
+<!-- Wrap the card in an anchor tag -->
+  <a href="./cyrus.html" class="card-link">
+    <div class="card">Colaler</div> 
+</a>
+<!-- Wrap the card in an anchor tag -->
+  <a href="./danya.html" class="card-link">
+    <div class="card">De Guzman</div>
+</a>
+<!-- Wrap the card in an anchor tag -->
+  <a href="./daisy.html" class="card-link">
+    <div class="card">Hilario</div>
+  </a>
+<!-- Wrap the card in an anchor tag -->
+  <a href="./ange.html" class="card-link">
+    <div class="card">Reyes</div>
+</a>
+</section>
+
+<footer>
+  © 2026 SHS Journey Page
+</footer>
+
+</body>
+</html>

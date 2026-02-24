@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Colaler</title>
+    <link rel="stylesheet" href="./style.css"/>
+</head>
+
+<body>
+
+    <h1> Hello, I am Cyrus M. Colaler 🌸✨ </h1>
+
+    <!-- Floating Stars -->
+    <div class="star" style="top: 50px; left: 100px; animation-duration: 12s;"></div>
+    <div class="star" style="top: 200px; left: 300px; animation-duration: 15s;"></div>
+    <div class="star" style="top: 400px; left: 500px; animation-duration: 18s;"></div>
+    <div class="star" style="top: 600px; left: 200px; animation-duration: 20s;"></div>
+    <div class="star" style="top: 800px; left: 400px; animation-duration: 17s;"></div>
+
+    <!-- Favorite Captured Moments -->
+    <section>
+        <h2> Favorite Captured Moments ! 📷 </h2>
+        <div class="polaroids">
+            <div class="polaroid">
+                <img src="./media/c1.jpg" alt="SHS night">
+                <p>During senior high school night</p>
+            </div>
+            <div class="polaroid">
+                <img src="./media/c2.jpg" alt="journalist">
+                <p>Writers of our own dreams</p>
+            </div>
+            <div class="polaroid">
+                <img src="./media/c3.jpg" alt="Final Defense">
+                <p>Final Defense on Pr2</p>
+            </div>
+        </div>
+        <a href="#projects" class="button"> See my Favorite Music 🎶 </a>
+    </section>
+
+    <!-- Favorite Music Section -->
+    <section>
+        <h2> Favorite Music 🎶 </h2>
+        <!-- Font Awesome for icons -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        </head>
+
+        <div class="mplayer">
+            <div class="player">
+                <img class="album-art" src="./media/c4.png"
+                    alt="Right Where You Belong">
+                <div class="song-info">
+                    <h2>Right Where You Belong</h2>
+                    <p>Julie Anne San Jose</p>
+                </div>
+                <div class="controls">
+                    <button id="prev"><i class="fa-solid fa-backward"></i></button>
+                    <button id="play"><i class="fa-solid fa-play"></i></button>
+                    <button id="next"><i class="fa-solid fa-forward"></i></button>
+                </div>
+                <audio id="audio"
+                    src= "./media/cymusic.mp4"></audio>
+                <script>
+                    const audio = document.getElementById('audio');
+                    const playBtn = document.getElementById('play');
+
+                    playBtn.addEventListener('click', () => {
+                        if (audio.paused) {
+                            audio.play();
+                            playBtn.innerHTML = '<i class="fa-solid fa-pause"></i>';
+                        } else {
+                            audio.pause();
+                            playBtn.innerHTML = '<i class="fa-solid fa-play"></i>';
+                        }
+                    }); 
+                </script>
+            </div>
+            <p>My favorite song, “Right Where You Belong” by Julie Anne San Jose, is special to me because it gives a strong feeling of comfort, self-acceptance, and reassurance. The message of the song reminds me that I don’t have to rush my life or compare my journey with others, because I am already in the place where I am meant to grow and improve.
+            </p>
+            <p>Whenever I listen to Right Where You Belong, I feel calm and motivated at the same time. Its lyrics encourage me to trust the process of my life, especially during moments when I feel unsure, pressured, or overwhelmed with school and personal challenges. The melody is gentle and inspiring, which makes the message even more meaningful and relatable to my experiences as a student.</p>
+        </div>
+        <a href="#contact" class="button"> See my Note 🧾</a>
+    </section>
+
+    <!-- Note Section -->
+    <section id="contact">
+        <h2> Note 🧾</h2>
+        <p> <span> Dear Future Me, </span></p>
+        <p> I hope you are happy, strong, and proud of how far you’ve come. Right now, life is not always easy, but I am trying my best every single day. I am learning, growing, and becoming more mature through my experiences, even the difficult ones. </p>
+        <p>If you are reading this, I hope you never forgot the dreams you once had and the person you promised to become. Please remember the struggles, the sacrifices, and the quiet moments when you chose to keep going even when it was hard. Those moments shaped you.</p>
+        <p>I hope you stayed kind, not only to others but also to yourself. I hope you learned to forgive your mistakes and celebrate your progress, no matter how small. Life may not be perfect, but I hope you found peace in who you are and where you are now.</p>
+        <P>Always stay humble, stay grateful, and never lose your passion for learning and improving. If you ever feel lost, look back and remember that your younger self believed in you so much.</P>
+        <p>No matter what happens, keep moving forward. You survived things you once thought you couldn’t, and that means you are stronger than you think.</p>
+        <p> Your current self, Cyrus <span>🌟</span>!</p>
+        <a href="#About me" class="button">  About me 🤍 </a>
+    </section>
+
+    <!-- About me Section -->
+    <section class="our">
+        <h2> About me 🤍 </h2>
+        <p>Email me at: <span> danyacoprada44@gmail.com </span> <span>💌</span></p>
+        <p><a href="https://www.facebook.com/cyrus.colaler.2024" class="our">Facebook: <span> Cyrus Colaler </span> </a><span>✨</span>!</p>
+        <p><a href="https://www.instagram.com/zy_rsmc/" class="our">Instagram: <span>zy_rsmc</span></a><span>🌷</span>!</p>
+        <a href="./Index.html" class="button"> Back to Home</a>
+    </section>
+</body>
+</html>

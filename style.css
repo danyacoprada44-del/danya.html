@@ -1,0 +1,203 @@
+ /* General Body & Fonts */
+ body {
+     margin: 0;
+     font-family: 'Comic Sans MS', cursive, sans-serif;
+     background: linear-gradient(120deg, #ffd1dc, #ffe0f5, #fff0f5);
+     background-size: 400% 400%;
+     animation: gradientBG 20s ease infinite;
+     overflow-x: hidden;
+ }
+
+ @keyframes gradientBG {
+     0% {
+         background-position: 0% 50%;
+     }
+
+     50% {
+         background-position: 100% 50%;
+     }
+
+     100% {
+         background-position: 0% 50%;
+     }
+ }
+
+ h1,
+ h2 {
+     color: #ff3366;
+     text-align: center;
+ }
+
+ /* Floating Stars */
+ .star {
+     position: absolute;
+     width: 15px;
+     height: 15px;
+     background: #fff;
+     border-radius: 50%;
+     box-shadow: 0 0 10px #fff;
+     animation: floatStar linear infinite;
+ }
+
+ @keyframes floatStar {
+     0% {
+         transform: translateY(0) translateX(0);
+         opacity: 0.5;
+     }
+
+     50% {
+         opacity: 1;
+     }
+
+     100% {
+         transform: translateY(-800px) translateX(200px);
+         opacity: 0;
+     }
+ }
+
+ /* Sections */
+ section {
+     max-width: 1000px;
+     margin: 100px auto;
+     background: rgba(255, 255, 255, 0.8);
+     border-radius: 25px;
+     padding: 50px;
+     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+     position: relative;
+ }
+
+ section h2 {
+     margin-top: 1;
+ }
+
+ .polaroids {
+     display: flex;
+     flex-wrap: wrap;
+     justify-content: center;
+     margin: 50px 0;
+     gap: 30px;
+ }
+
+
+ .polaroid {
+     background: rgb(211, 174, 194);
+     padding: 15px 10px 40px;
+     width: 400px;
+     box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2);
+     transform: rotate(-2deg);
+     transition: transform 0.3s;
+ }
+
+ .polaroid:hover {
+     transform: rotate(2deg) scale(1.05);
+ }
+
+ .polaroid img {
+     width: 100%;
+     border-radius: 10px;
+ }
+
+ .player {
+     background-color: #fff;
+     border-radius: 20px;
+     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+     width: 350px;
+     padding: 25px;
+     text-align: center;
+ }
+
+ .album-art {
+     width: 300px;
+     height: 300px;
+     border-radius: 15px;
+     margin-bottom: 20px;
+     object-fit: cover;
+     border: 4px solid rgb(211, 174, 194);
+ }
+
+ .song-info h2 {
+     margin: 5px 0;
+     font-size: 22px;
+     color: #ff6f91;
+ }
+
+ .song-info p {
+     margin: 0;
+     font-size: 16px;
+     color: #ff9aa2;
+ }
+
+ .audio {
+     width: 100%;
+     margin-top: 20px;
+     outline: none;
+     border-radius: 5px;
+ }
+
+ .controls {
+     display: flex;
+     justify-content: space-around;
+     align-items: center;
+     margin-top: 15px;
+ }
+
+ .controls button {
+     background: none;
+     border: none;
+     color: #ff6f91;
+     /* Pink theme */
+     font-size: 24px;
+     cursor: pointer;
+     transition: transform 0.2s, color 0.2s;
+ }
+
+ .controls button:hover {
+     transform: scale(1.2);
+     color: #ff3f6f;
+ }
+
+ /* Cute Buttons */
+ .button {
+     display: inline-block;
+     background: #ff99bb;
+     color: white;
+     padding: 10px 20px;
+     border-radius: 20px;
+     text-decoration: none;
+     margin-top: 20px;
+     transition: transform 0.3s, background 0.3s;
+ }
+
+ .button:hover {
+     transform: scale(1.1) rotate(-5deg);
+     background: #ff6699;
+ }
+
+ /* Small icons inside text */
+ p span {
+     font-size: 1.2em;
+     margin: 0 5px;
+ }
+
+ /* Animations for sections */
+ section {
+     animation: floatSection 2s ease-in-out;
+ }
+
+ @keyframes floatSection {
+     0% {
+         transform: translateY(20px);
+         opacity: 0;
+     }
+
+     100% {
+         transform: translateY(0);
+         opacity: 1;
+     }
+ }
+
+ .our {
+    text-decoration: none; /* Remove underline */ 
+    color: inherit;        /* remove default link colors */
+}
+

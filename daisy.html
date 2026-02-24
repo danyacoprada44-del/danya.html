@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Hilario</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+
+    <h1> Hi, I am Daisylyn C. Hilario 🌸✨ </h1>
+
+    <!-- Floating Stars -->
+    <div class="star" style="top: 50px; left: 100px; animation-duration: 12s;"></div>
+    <div class="star" style="top: 200px; left: 300px; animation-duration: 15s;"></div>
+    <div class="star" style="top: 400px; left: 500px; animation-duration: 18s;"></div>
+    <div class="star" style="top: 600px; left: 200px; animation-duration: 20s;"></div>
+    <div class="star" style="top: 800px; left: 400px; animation-duration: 17s;"></div>
+
+    <!-- Favorite Captured Moments -->
+    <section>
+        <h2> Favorite Captured Moments ! 📷 </h2>
+        <div class="polaroids">
+            <div class="polaroid">
+                <img src="./media/d2.jpg" alt="victory">
+                <p>The moment of victory</p>
+            </div>
+            <div class="polaroid">
+                <img src="./media/d3.jpg" alt="Retreat">
+                <p>The night during our retreat</p>
+            </div>
+            <div class="polaroid">
+                <img src="./media/d4.jpg" alt="Class Picture">
+                <p>During our class picture for the last year of SHS</p>
+            </div>
+        </div>
+        <a href="#projects" class="button"> See my Favorite Music 🎶 </a>
+    </section>
+
+    <!-- Favorite Music Section -->
+    <section>
+        <h2> Favorite Music 🎶 </h2>
+        <!-- Font Awesome for icons -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        </head>
+
+        <div class="mplayer">
+            <div class="player">
+                <img class="album-art" src="./media/d1"
+                    alt="there is light that never goes out">
+                <div class="song-info">
+                    <h2>Everything I Own</h2>
+                    <p>Bread</p>
+                </div>
+                <div class="controls">
+                    <button id="prev"><i class="fa-solid fa-backward"></i></button>
+                    <button id="play"><i class="fa-solid fa-play"></i></button>
+                    <button id="next"><i class="fa-solid fa-forward"></i></button>
+                </div>
+                <audio id="audio"
+                    src="./media/daisy music.webm"></audio>
+                <script>
+                    const audio = document.getElementById('audio');
+                    const playBtn = document.getElementById('play');
+
+                    playBtn.addEventListener('click', () => {
+                        if (audio.paused) {
+                            audio.play();
+                            playBtn.innerHTML = '<i class="fa-solid fa-pause"></i>';
+                        } else {
+                            audio.pause();
+                            playBtn.innerHTML = '<i class="fa-solid fa-play"></i>';
+                        }
+                    }); 
+                </script>
+            </div>
+            <p>When I say I'd give 'Everything I Own' for my family, it's not just a figure of speech, it's how I truly feel. This song perfectly expresses that no matter what challenges come our way, no matter what I have to sacrifice, my family's well-being and happiness will always be my absolute priority. Just like the song talks about the irreplaceable bond and the profound impact someone has on your life, my family has shaped me into who I am. You've given me shelter, support, and unconditional love, and for that, I would truly give everything I possess.</p>
+        </div>
+        <a href="#contact" class="button"> See my Note 🧾</a>
+    </section>
+
+    <!-- Note Section -->
+    <section id="contact">
+        <h2> Note 🧾</h2>
+        <p> <span> To my Future self, </span></p>
+        <p>I truly see myself in the future as a Registered Nurse, working in a respected hospital, whether here in the Philippines or even abroad. Nursing is incredibly important to me because it allows me to help people who are sick. I deeply desire to care for my patients with kindness, patience, and profound respect.</p>
+        <p>I know that nursing isn't easy, but I am more than willing to work hard to achieve my dream of becoming a registered nurse. I hope to make a positive difference in people's lives and, of course, to make my family proud. Even though my family also wants this for me, I will do it for them and for myself. I will give my absolute best for this dream. Besides, I love taking care of others, so becoming a nurse naturally became my dream. I also want to work abroad, not just because the salary is higher, but because I want to bring my family to another country. I want my family to experience those kinds of things. They are my inspiration for this dream. It's what the little girl in me always dreamed of. I love helping people; I'm going to be making a difference, and letting God's love overflow through me.</p>
+        <p> From your younger self, Daisy <span>🌟</span>!</p>
+        <a href="#About me" class="button">  About me 🤍 </a>
+    </section>
+
+    <!-- About me Section -->
+    <section class="our">
+        <h2> About me 🤍 </h2>
+        <p>Email me at: <span> daisycruz2908@gmail.com </span> <span>💌</span></p>
+        <p><a href="https://www.facebook.com/daisy.cruz.342495" class="our">Facebook: <span> Daisy Cruz</span> </a><span>✨</span>!</p>
+        <p><a href="https://www.instagram.com/dysc.rz/" class="our">Instagram: <span> dysc.rz </span></a><span>🌷</span>!</p>
+        <a href="./Index.html" class="button"> Back to Home</a>
+    </section>
+</body>
+</html>
